@@ -9,7 +9,19 @@
     "geom:bbox":"105.73855,10.30989,105.73855,10.30989",
     "geom:latitude":10.30989,
     "geom:longitude":105.73855,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"Quan GJuc Thinh",
+    "gn:country_code":"VN",
+    "gn:dem":4,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":12166273,
+    "gn:latitude":10.30989,
+    "gn:longitude":105.73855,
+    "gn:modification_date":"2026-03-14",
+    "gn:name":"Qu\u1eadn \u0110\u1ee9c Th\u1ecbnh",
     "gn:population":132000,
+    "gn:timezone":"Asia/Ho_Chi_Minh",
     "iso:country":"VN",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782169 (Sa Dec), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12166273: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12166273"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895093141,
-    "wof:lastmodified":1795747175,
+    "wof:lastmodified":1795933246,
     "wof:name":"Qu\u1eadn \u0110\u1ee9c Th\u1ecbnh",
     "wof:parent_id":1108782169,
     "wof:placetype":"locality",

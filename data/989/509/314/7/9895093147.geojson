@@ -9,7 +9,20 @@
     "geom:bbox":"105.7404,21.0045,105.7404,21.0045",
     "geom:latitude":21.0045,
     "geom:longitude":105.7404,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"019",
+    "gn:asciiname":"Vinhomes Smart City",
+    "gn:country_code":"VN",
+    "gn:dem":18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13494193,
+    "gn:latitude":21.0045,
+    "gn:longitude":105.7404,
+    "gn:modification_date":"2025-07-29",
+    "gn:name":"Vinhomes Smart City",
     "gn:population":50000,
+    "gn:timezone":"Asia/Ho_Chi_Minh",
     "iso:country":"VN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108780811 (Tu Liem), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494193: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494193"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093147,
-    "wof:lastmodified":1795747175,
+    "wof:lastmodified":1795933246,
     "wof:name":"Vinhomes Smart City",
     "wof:parent_id":1108780811,
     "wof:placetype":"locality",
