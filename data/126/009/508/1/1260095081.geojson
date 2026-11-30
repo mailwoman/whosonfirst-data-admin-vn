@@ -26,6 +26,12 @@
     "lbl:bbox":"108.06333,14.29667,108.10333,14.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8336639502927: \"4185d9d2-a8cf-4635-94c3-f3ea3e3cc831\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1578599
+        "gn:id":1578599,
+        "ovtr:id":"4185d9d2-a8cf-4635-94c3-f3ea3e3cc831"
     },
     "wof:country":"VN",
     "wof:geomhash":"f171c2312e25cacd1b80f5662fc2bdf2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260095081,
-    "wof:lastmodified":1566650126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kon Kotu",
     "wof:parent_id":1108781773,
     "wof:placetype":"locality",

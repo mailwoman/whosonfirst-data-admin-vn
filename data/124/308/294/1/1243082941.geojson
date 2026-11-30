@@ -26,6 +26,12 @@
     "lbl:bbox":"105.38,20.48,105.42,20.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8921120655227: \"d0db83ef-87ab-4185-9fff-019197ebf952\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1563126
+        "gn:id":1563126,
+        "ovtr:id":"d0db83ef-87ab-4185-9fff-019197ebf952"
     },
     "wof:country":"VN",
     "wof:geomhash":"ee9cb16b7c73a0fdd3f1cf59bd56c2ee",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243082941,
-    "wof:lastmodified":1566651172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Van Duc",
     "wof:parent_id":1108781059,
     "wof:placetype":"locality",

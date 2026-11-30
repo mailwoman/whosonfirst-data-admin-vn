@@ -27,6 +27,12 @@
     "lbl:bbox":"107.34667,20.78,107.38667,20.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686815281906: \"a5fb1dab-f2ed-4131-b8a6-7b61f15287ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1572472
+        "gn:id":1572472,
+        "ovtr:id":"a5fb1dab-f2ed-4131-b8a6-7b61f15287ac"
     },
     "wof:country":"VN",
     "wof:geomhash":"bf484624327bdb32b3f03c0abe972b2d",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209775573,
-    "wof:lastmodified":1566649516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngoc Doa",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

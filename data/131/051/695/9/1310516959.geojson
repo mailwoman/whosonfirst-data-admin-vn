@@ -26,6 +26,12 @@
     "lbl:bbox":"109.03,13.93,109.07,13.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8476455596374: \"2a1c45d7-d94a-4c55-80b9-026610fcd655\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1587868
+        "gn:id":1587868,
+        "ovtr:id":"2a1c45d7-d94a-4c55-80b9-026610fcd655"
     },
     "wof:country":"VN",
     "wof:geomhash":"7c8fd6589b590b22b81acfdcc1a6d6e0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310516959,
-    "wof:lastmodified":1566650756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Binh Duc",
     "wof:parent_id":1108781683,
     "wof:placetype":"locality",

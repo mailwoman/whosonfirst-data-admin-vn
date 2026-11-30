@@ -26,6 +26,12 @@
     "lbl:bbox":"103.55867,22.34522,103.59867,22.38522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263233289820: \"d79358be-0f2c-4b78-9068-61f916f14ddb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9981465
+        "gn:id":9981465,
+        "ovtr:id":"d79358be-0f2c-4b78-9068-61f916f14ddb"
     },
     "wof:country":"VN",
     "wof:geomhash":"bedb7755407e6e82064c18a98a516675",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242696657,
-    "wof:lastmodified":1566651329,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keo Thau",
     "wof:parent_id":1108780979,
     "wof:placetype":"locality",

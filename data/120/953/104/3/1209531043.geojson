@@ -26,6 +26,12 @@
     "lbl:bbox":"107.19667,10.46333,107.23667,10.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483131897792: \"0e980af3-94c3-4b25-8268-47e1c137eff8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1562279
+        "gn:id":1562279,
+        "ovtr:id":"0e980af3-94c3-4b25-8268-47e1c137eff8"
     },
     "wof:country":"VN",
     "wof:geomhash":"eefa4da682a0445b8850e8c379fd0f38",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209531043,
-    "wof:lastmodified":1566649380,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xa Long Dien",
     "wof:parent_id":85632763,
     "wof:placetype":"locality",

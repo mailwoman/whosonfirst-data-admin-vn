@@ -26,6 +26,12 @@
     "lbl:bbox":"105.46222,22.32492,105.50222,22.36492",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8615538926268: \"cf947b00-83e6-4fc4-949b-2caf67b388bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8309313
+        "gn:id":8309313,
+        "ovtr:id":"cf947b00-83e6-4fc4-949b-2caf67b388bd"
     },
     "wof:country":"VN",
     "wof:geomhash":"a1ddd08dfa52f0737bcfb6e350ba0540",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276893001,
-    "wof:lastmodified":1566648967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phia Trang",
     "wof:parent_id":1108780925,
     "wof:placetype":"locality",

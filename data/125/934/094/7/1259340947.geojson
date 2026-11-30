@@ -26,6 +26,12 @@
     "lbl:bbox":"108.28,11.59667,108.32,11.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021811564184: \"be740608-53b8-4f86-ba44-254cecfd9099\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1583941
+        "gn:id":1583941,
+        "ovtr:id":"be740608-53b8-4f86-ba44-254cecfd9099"
     },
     "wof:country":"VN",
     "wof:geomhash":"e638cdebd78847dc73abf8a1d1053232",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259340947,
-    "wof:lastmodified":1566651914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dang Som",
     "wof:parent_id":1108781897,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"107.83,21.63,107.87,21.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040504656880: \"c59f5ea7-16e6-4a65-bfb8-b85714344093\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1566000
+        "gn:id":1566000,
+        "ovtr:id":"c59f5ea7-16e6-4a65-bfb8-b85714344093"
     },
     "wof:country":"VN",
     "wof:geomhash":"ce50e6c52190d080d06b63ada062c488",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242834333,
-    "wof:lastmodified":1566651456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Than Poun",
     "wof:parent_id":1108781113,
     "wof:placetype":"locality",

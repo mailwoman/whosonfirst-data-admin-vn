@@ -26,6 +26,12 @@
     "lbl:bbox":"106.20667,17.62906,106.24667,17.66906",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332497538327: \"e694444f-4a48-4201-81ff-71208555ff21\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1579373
+        "gn:id":1579373,
+        "ovtr:id":"e694444f-4a48-4201-81ff-71208555ff21"
     },
     "wof:country":"VN",
     "wof:geomhash":"98f0eca951e190d25ddb19b30fcc6997",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1225863857,
-    "wof:lastmodified":1566652217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tay Gat",
     "wof:parent_id":1108781531,
     "wof:placetype":"locality",

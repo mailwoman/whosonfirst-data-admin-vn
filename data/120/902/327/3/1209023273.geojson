@@ -26,6 +26,12 @@
     "lbl:bbox":"104.49667,22.48,104.53667,22.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8599627257046: \"756dadcc-aa89-40cd-9403-3b6ca27e3d33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1579213
+        "gn:id":1579213,
+        "ovtr:id":"756dadcc-aa89-40cd-9403-3b6ca27e3d33"
     },
     "wof:country":"VN",
     "wof:geomhash":"c1f1ab00df8663f72acb328ba3597f3e",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209023273,
-    "wof:lastmodified":1566649746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khon Lung",
     "wof:parent_id":85632763,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"104.79199,8.83707,104.83199,8.87707",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8524626373113: \"ad73a068-32ad-4aa3-a88a-6e93f851dda3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1561914
+        "gn:id":1561914,
+        "ovtr:id":"ad73a068-32ad-4aa3-a88a-6e93f851dda3"
     },
     "wof:country":"VN",
     "wof:geomhash":"8625a5adb15993f2c14089383fa1f306",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326849279,
-    "wof:lastmodified":1566647550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cai Doi Vam",
     "wof:parent_id":1108782341,
     "wof:placetype":"locality",

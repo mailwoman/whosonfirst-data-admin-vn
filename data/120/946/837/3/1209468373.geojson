@@ -26,6 +26,12 @@
     "lbl:bbox":"105.58,19.46333,105.62,19.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660691202560: \"01b672e5-1283-4be4-bd6b-f14d539b0e62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1591339
+        "gn:id":1591339,
+        "ovtr:id":"01b672e5-1283-4be4-bd6b-f14d539b0e62"
     },
     "wof:country":"VN",
     "wof:geomhash":"4deed4febaccfb40f335be80b4943a27",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209468373,
-    "wof:lastmodified":1566649549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bai Dop",
     "wof:parent_id":85632763,
     "wof:placetype":"locality",

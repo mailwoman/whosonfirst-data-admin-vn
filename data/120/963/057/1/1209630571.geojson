@@ -26,6 +26,12 @@
     "lbl:bbox":"108.29667,14.68,108.33667,14.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8968831764707: \"1759e3a4-dd42-446d-97f2-022d7510df06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1574995
+        "gn:id":1574995,
+        "ovtr:id":"1759e3a4-dd42-446d-97f2-022d7510df06"
     },
     "wof:country":"VN",
     "wof:geomhash":"0a85c2e508d1be58ffb5c9be790d80bc",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209630571,
-    "wof:lastmodified":1566649488,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mak Pan",
     "wof:parent_id":85632763,
     "wof:placetype":"locality",

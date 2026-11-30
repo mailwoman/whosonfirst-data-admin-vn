@@ -26,6 +26,12 @@
     "lbl:bbox":"105.04667,20.86333,105.08667,20.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8881324912267: \"64b618e4-b43d-423a-b104-a6a34759a268\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1568553
+        "gn:id":1568553,
+        "ovtr:id":"64b618e4-b43d-423a-b104-a6a34759a268"
     },
     "wof:country":"VN",
     "wof:geomhash":"de90df22e4b9250b6acbaa954365d3c8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193152349,
-    "wof:lastmodified":1566649975,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quy Duc",
     "wof:parent_id":1108781043,
     "wof:placetype":"locality",

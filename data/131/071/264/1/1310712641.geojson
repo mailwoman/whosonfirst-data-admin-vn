@@ -26,6 +26,12 @@
     "lbl:bbox":"104.80502,9.01984,104.84502,9.05984",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018801278100: \"37df80e7-4448-463b-995c-018f01d36b31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1563193
+        "gn:id":1563193,
+        "ovtr:id":"37df80e7-4448-463b-995c-018f01d36b31"
     },
     "wof:country":"VN",
     "wof:geomhash":"703574d99cb1a39ebc6c27fee0b3236f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310712641,
-    "wof:lastmodified":1566650470,
+    "wof:lastmodified":1796066469,
     "wof:name":"Song Ong Doc",
     "wof:parent_id":1108782331,
     "wof:placetype":"locality",

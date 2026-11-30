@@ -26,6 +26,12 @@
     "lbl:bbox":"107.24667,10.88,107.28667,10.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8138976975803: \"894829f5-ebb5-4638-9a05-e12f2a6a901a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1592625
+        "gn:id":1592625,
+        "ovtr:id":"894829f5-ebb5-4638-9a05-e12f2a6a901a"
     },
     "wof:country":"VN",
     "wof:geomhash":"743908121ddfc5e40d8440dc5211a1ae",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193035051,
-    "wof:lastmodified":1566650010,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ap Phu Hoa",
     "wof:parent_id":1108781985,
     "wof:placetype":"locality",

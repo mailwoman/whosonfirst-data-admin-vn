@@ -26,6 +26,12 @@
     "lbl:bbox":"109.03,13.86333,109.07,13.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065283925867: \"a7055af6-aa49-442c-9815-6e18eb7c39f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1582829
+        "gn:id":1582829,
+        "ovtr:id":"a7055af6-aa49-442c-9815-6e18eb7c39f2"
     },
     "wof:country":"VN",
     "wof:geomhash":"168139cad7a9801495ccc893253647a2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226061565,
-    "wof:lastmodified":1566652429,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dong Lam",
     "wof:parent_id":1108781683,
     "wof:placetype":"locality",

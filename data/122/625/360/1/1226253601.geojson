@@ -26,6 +26,12 @@
     "lbl:bbox":"106.06111,9.70417,106.10111,9.74417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033456467230: \"98545903-7427-4c3a-81e9-a9468e0cd320\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1584284
+        "gn:id":1584284,
+        "ovtr:id":"98545903-7427-4c3a-81e9-a9468e0cd320"
     },
     "wof:country":"VN",
     "wof:geomhash":"b9247b8dc34bddd5d61a9ca09f46579f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226253601,
-    "wof:lastmodified":1566652281,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dai Ngai",
     "wof:parent_id":1108782299,
     "wof:placetype":"locality",

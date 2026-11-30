@@ -26,6 +26,12 @@
     "lbl:bbox":"106.33,10.34667,106.37,10.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036464151286: \"b8013c7a-b075-4109-a0f9-deaa7ba480f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1583825
+        "gn:id":1583825,
+        "ovtr:id":"b8013c7a-b075-4109-a0f9-deaa7ba480f8"
     },
     "wof:country":"VN",
     "wof:geomhash":"e6ce49fd680909cd76c374a74803d98d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226185103,
-    "wof:lastmodified":1566652088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dao Thanh",
     "wof:parent_id":1108782093,
     "wof:placetype":"locality",

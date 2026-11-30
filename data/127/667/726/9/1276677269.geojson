@@ -27,6 +27,12 @@
     "lbl:bbox":"107.96333,14.86333,108.00333,14.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459969276898: \"dda2316a-3c98-48ef-b902-6d157c2e2f62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1563456
+        "gn:id":1563456,
+        "ovtr:id":"dda2316a-3c98-48ef-b902-6d157c2e2f62"
     },
     "wof:country":"VN",
     "wof:geomhash":"33d39bc420b0fe2b5fd37d0987c45f78",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276677269,
-    "wof:lastmodified":1566649076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tu Mrong",
     "wof:parent_id":1108781791,
     "wof:placetype":"locality",

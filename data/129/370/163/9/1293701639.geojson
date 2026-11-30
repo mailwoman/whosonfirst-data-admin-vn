@@ -26,6 +26,12 @@
     "lbl:bbox":"107.81333,14.18,107.85333,14.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546852681307: \"40caef11-5a8a-4530-ba24-c1f80ae250af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1569391
+        "gn:id":1569391,
+        "ovtr:id":"40caef11-5a8a-4530-ba24-c1f80ae250af"
     },
     "wof:country":"VN",
     "wof:geomhash":"8b1ef2f0b1f8f7bb630f8ff48ba1c44b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293701639,
-    "wof:lastmodified":1566648466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Plei Monoun",
     "wof:parent_id":1108781803,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"107.44667,12.09667,107.48667,12.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8908716292036: \"30e7c318-d0b1-4896-9e3a-606db6ca634f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1587298
+        "gn:id":1587298,
+        "ovtr:id":"30e7c318-d0b1-4896-9e3a-606db6ca634f"
     },
     "wof:country":"VN",
     "wof:geomhash":"150a117ce288a69f12386a2e2d70ad09",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327049191,
-    "wof:lastmodified":1566647507,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bu Daic",
     "wof:parent_id":1108781881,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"106.82891,11.14666,106.86891,11.18666",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567205665536: \"f18c53d1-767c-40a6-b72d-1b04f48452b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9091654
+        "gn:id":9091654,
+        "ovtr:id":"f18c53d1-767c-40a6-b72d-1b04f48452b0"
     },
     "wof:country":"VN",
     "wof:geomhash":"6dc4f2681679948d0f6953659c560555",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277089651,
-    "wof:lastmodified":1566648843,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ap Mot",
     "wof:parent_id":1108781961,
     "wof:placetype":"locality",

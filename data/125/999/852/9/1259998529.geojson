@@ -26,6 +26,12 @@
     "lbl:bbox":"108.59713,13.69321,108.63713,13.73321",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8974129419940: \"696484a3-c96f-4f9d-a437-264f4596c584\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8701418
+        "gn:id":8701418,
+        "ovtr:id":"696484a3-c96f-4f9d-a437-264f4596c584"
     },
     "wof:country":"VN",
     "wof:geomhash":"df369e291f45986dcd6b6c6b9c89bebe",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259998529,
-    "wof:lastmodified":1566651721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ha Tieng",
     "wof:parent_id":1108781809,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"106.28614,10.87221,106.32614,10.91221",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8482269697169: \"5d331c3e-1a89-4edc-b20e-7fe111f37b71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9101404
+        "gn:id":9101404,
+        "ovtr:id":"5d331c3e-1a89-4edc-b20e-7fe111f37b71"
     },
     "wof:country":"VN",
     "wof:geomhash":"3df267fb8bbb9c4e0beef352e96e8b30",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293447355,
-    "wof:lastmodified":1566648835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dong Thanh",
     "wof:parent_id":1108782075,
     "wof:placetype":"locality",

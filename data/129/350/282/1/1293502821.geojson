@@ -26,6 +26,12 @@
     "lbl:bbox":"106.93552,21.6825,106.97552,21.7225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197524634649: \"bbb15a42-5c8d-42c4-9de0-088d6b0826ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1573844
+        "gn:id":1573844,
+        "ovtr:id":"bbb15a42-5c8d-42c4-9de0-088d6b0826ea"
     },
     "wof:country":"VN",
     "wof:geomhash":"66f2ec13d93f612113765c2999eed41d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293502821,
-    "wof:lastmodified":1566648584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thi Tran Na Duong",
     "wof:parent_id":1108781105,
     "wof:placetype":"locality",

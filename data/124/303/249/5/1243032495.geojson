@@ -26,6 +26,12 @@
     "lbl:bbox":"106.57806,10.74028,106.61806,10.78028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331327646178: \"7a35e4a2-b3c6-468e-b2c7-b1b43196e9bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1587748
+        "gn:id":1587748,
+        "ovtr:id":"7a35e4a2-b3c6-468e-b2c7-b1b43196e9bb"
     },
     "wof:country":"VN",
     "wof:geomhash":"2eaf6edfd2e3dad77b22fcb1a456dd0c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243032495,
-    "wof:lastmodified":1566651418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Binh Tri Dong",
     "wof:parent_id":1108782043,
     "wof:placetype":"locality",

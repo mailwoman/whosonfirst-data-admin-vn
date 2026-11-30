@@ -26,6 +26,12 @@
     "lbl:bbox":"107.92362,14.78123,107.96362,14.82123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333215189216: \"fe134411-e195-446e-9192-0514c712e1a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1584199
+        "gn:id":1584199,
+        "ovtr:id":"fe134411-e195-446e-9192-0514c712e1a6"
     },
     "wof:country":"VN",
     "wof:geomhash":"84692b7ad132b2342b78e382d7b05367",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260300713,
-    "wof:lastmodified":1566650153,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dak Ha",
     "wof:parent_id":1108781791,
     "wof:placetype":"locality",

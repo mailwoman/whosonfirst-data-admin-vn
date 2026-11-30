@@ -26,6 +26,12 @@
     "lbl:bbox":"105.23,9.88,105.27,9.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759100030403: \"44d06230-974f-47e7-9a11-5774ffe11273\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1593442
+        "gn:id":1593442,
+        "ovtr:id":"44d06230-974f-47e7-9a11-5774ffe11273"
     },
     "wof:country":"VN",
     "wof:geomhash":"9bcaa711ef377d586fe9df5cbb4bda24",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327402887,
-    "wof:lastmodified":1566647387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ap Giong Da",
     "wof:parent_id":1108782233,
     "wof:placetype":"locality",

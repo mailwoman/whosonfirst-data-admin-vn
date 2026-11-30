@@ -26,6 +26,12 @@
     "lbl:bbox":"106.54667,10.38,106.58667,10.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951126891430: \"2377f09d-4de8-4f55-b8f7-d2ce5d6b8b35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1582616
+        "gn:id":1582616,
+        "ovtr:id":"2377f09d-4de8-4f55-b8f7-d2ce5d6b8b35"
     },
     "wof:country":"VN",
     "wof:geomhash":"fc3338a0178c6e637fee0e42c376dd3c",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344000781,
-    "wof:lastmodified":1566647869,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dong Son",
     "wof:parent_id":1108782107,
     "wof:placetype":"locality",

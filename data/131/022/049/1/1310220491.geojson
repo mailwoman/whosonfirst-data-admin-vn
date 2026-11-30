@@ -26,6 +26,12 @@
     "lbl:bbox":"107.7294,15.03693,107.7694,15.07693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252350010264: \"98932363-ee62-488a-8412-36cd1dadd472\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8676018
+        "gn:id":8676018,
+        "ovtr:id":"98932363-ee62-488a-8412-36cd1dadd472"
     },
     "wof:country":"VN",
     "wof:geomhash":"7d9f05d1f3ebbe780637c2b7cf36e91e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310220491,
-    "wof:lastmodified":1566650434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dak Pol",
     "wof:parent_id":1108781777,
     "wof:placetype":"locality",

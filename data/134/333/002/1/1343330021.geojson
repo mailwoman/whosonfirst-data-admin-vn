@@ -26,6 +26,12 @@
     "lbl:bbox":"108.52604,12.07747,108.56604,12.11747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581769951005: \"7218f637-1e02-44d5-b5e8-de5942e16eb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10029492
+        "gn:id":10029492,
+        "ovtr:id":"7218f637-1e02-44d5-b5e8-de5942e16eb5"
     },
     "wof:country":"VN",
     "wof:geomhash":"7b76fa6c3298ef1c4e2455df1a7b6d3e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343330021,
-    "wof:lastmodified":1566648085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buon Da Ro Hoa",
     "wof:parent_id":1108781891,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"108.09667,11.59667,108.13667,11.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8117918134534: \"8d8643cf-0b04-4d6b-8d7a-9f6f56d3adec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1582843
+        "gn:id":1582843,
+        "ovtr:id":"8d8643cf-0b04-4d6b-8d7a-9f6f56d3adec"
     },
     "wof:country":"VN",
     "wof:geomhash":"4c1b1a5ea12261c4ee859c48eea99479",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1192986789,
-    "wof:lastmodified":1566650052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dong Lac",
     "wof:parent_id":1108781899,
     "wof:placetype":"locality",

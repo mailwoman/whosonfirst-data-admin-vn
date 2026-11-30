@@ -26,6 +26,12 @@
     "lbl:bbox":"106.21333,20.94667,106.25333,20.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467595108032: \"ca326e0a-09df-4dfc-b633-fb8a9e5065ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1594475
+        "gn:id":1594475,
+        "ovtr:id":"ca326e0a-09df-4dfc-b633-fb8a9e5065ad"
     },
     "wof:country":"VN",
     "wof:geomhash":"c233ee0aeb037a5b6ad6e69910868f93",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276138419,
-    "wof:lastmodified":1566649165,
+    "wof:lastmodified":1796066469,
     "wof:name":"An Diem",
     "wof:parent_id":1108781247,
     "wof:placetype":"locality",

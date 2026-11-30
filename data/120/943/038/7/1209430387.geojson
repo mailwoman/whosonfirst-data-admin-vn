@@ -26,6 +26,12 @@
     "lbl:bbox":"105.89737,20.13635,105.93737,20.17635",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132681208871: \"bc17dbb3-3075-4520-810d-69b3df62df4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1941427,
+        "ovtr:id":"bc17dbb3-3075-4520-810d-69b3df62df4b",
         "wk:page":"Tam_Diep"
     },
     "wof:country":"VN",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209430387,
-    "wof:lastmodified":1566649852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tam Diep",
     "wof:parent_id":85632763,
     "wof:placetype":"locality",

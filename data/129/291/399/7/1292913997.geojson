@@ -26,6 +26,12 @@
     "lbl:bbox":"109.11333,14.19667,109.15333,14.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691975588455: \"6318d4ff-4b6c-4c20-9d92-f0cd4a4e7cc9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1584291
+        "gn:id":1584291,
+        "ovtr:id":"6318d4ff-4b6c-4c20-9d92-f0cd4a4e7cc9"
     },
     "wof:country":"VN",
     "wof:geomhash":"5abbd25afe30345626c864292db8c315",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292913997,
-    "wof:lastmodified":1566648669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dai Luong",
     "wof:parent_id":1108781675,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"109.13,13.83,109.17,13.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8977635380014: \"299448f8-bf56-4674-8e25-a07c6b42b2ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1568799
+        "gn:id":1568799,
+        "ovtr:id":"299448f8-bf56-4674-8e25-a07c6b42b2ec"
     },
     "wof:country":"VN",
     "wof:geomhash":"faaeda124659ecbd7f602b1c1350e185",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259593901,
-    "wof:lastmodified":1566651844,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quang Hi",
     "wof:parent_id":1108781687,
     "wof:placetype":"locality",

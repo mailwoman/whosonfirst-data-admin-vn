@@ -26,6 +26,12 @@
     "lbl:bbox":"108.09667,12.71333,108.13667,12.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8098235255610: \"fc09cf96-6c2a-4bb5-b8f5-6815715da8a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1583736
+        "gn:id":1583736,
+        "ovtr:id":"fc09cf96-6c2a-4bb5-b8f5-6815715da8a7"
     },
     "wof:country":"VN",
     "wof:geomhash":"dc729d40dbf220cea8076018dadecf96",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243573189,
-    "wof:lastmodified":1566651413,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dat Ly",
     "wof:parent_id":1108781833,
     "wof:placetype":"locality",

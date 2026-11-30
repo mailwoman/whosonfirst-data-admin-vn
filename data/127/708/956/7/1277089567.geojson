@@ -26,6 +26,12 @@
     "lbl:bbox":"109.08,13.98,109.12,14.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671607338113: \"f4d537b0-bbca-479d-ac73-d442927eb9e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1594455
+        "gn:id":1594455,
+        "ovtr:id":"f4d537b0-bbca-479d-ac73-d442927eb9e9"
     },
     "wof:country":"VN",
     "wof:geomhash":"4ff2f9aea09708432f3f37d3176042b6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277089567,
-    "wof:lastmodified":1566648860,
+    "wof:lastmodified":1796066469,
     "wof:name":"An Duc",
     "wof:parent_id":1108781681,
     "wof:placetype":"locality",

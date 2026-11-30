@@ -26,6 +26,12 @@
     "lbl:bbox":"107.28,16.69667,107.32,16.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156202964303: \"96df79c3-daa3-4ba4-91cf-fa91637e545f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1572158
+        "gn:id":1572158,
+        "ovtr:id":"96df79c3-daa3-4ba4-91cf-fa91637e545f"
     },
     "wof:country":"VN",
     "wof:geomhash":"5b548d64526d8d752a24044b2315cb88",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277085059,
-    "wof:lastmodified":1566648845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nha Tho Trung Don",
     "wof:parent_id":1108781555,
     "wof:placetype":"locality",

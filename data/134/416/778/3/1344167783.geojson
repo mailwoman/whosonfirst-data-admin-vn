@@ -26,6 +26,12 @@
     "lbl:bbox":"109.06333,13.99667,109.10333,14.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8347435392930: \"88a28936-c1ec-479c-8076-c3dd7bcc6d41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1570289
+        "gn:id":1570289,
+        "ovtr:id":"88a28936-c1ec-479c-8076-c3dd7bcc6d41"
     },
     "wof:country":"VN",
     "wof:geomhash":"6ab2002ffa490f8872092a73a992e77e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344167783,
-    "wof:lastmodified":1566648138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phu Nhan",
     "wof:parent_id":1108781681,
     "wof:placetype":"locality",

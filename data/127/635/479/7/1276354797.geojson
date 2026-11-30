@@ -26,6 +26,12 @@
     "lbl:bbox":"105.61333,10.19667,105.65333,10.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853190918650: \"6f0c28a2-1db6-4f87-bf05-b4274c76d411\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1593358
+        "gn:id":1593358,
+        "ovtr:id":"6f0c28a2-1db6-4f87-bf05-b4274c76d411"
     },
     "wof:country":"VN",
     "wof:geomhash":"2566857ff659718ec0e12f3641e2115d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276354797,
-    "wof:lastmodified":1566649088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ap Hoa Dinh",
     "wof:parent_id":1108782191,
     "wof:placetype":"locality",

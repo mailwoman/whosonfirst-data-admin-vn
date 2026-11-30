@@ -26,6 +26,12 @@
     "lbl:bbox":"105.86333,10.73,105.90333,10.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8135177652242: \"50f4fd78-89fe-44e3-a3a3-72465574e8b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1592370
+        "gn:id":1592370,
+        "ovtr:id":"50f4fd78-89fe-44e3-a3a3-72465574e8b6"
     },
     "wof:country":"VN",
     "wof:geomhash":"875fc1f34327c52b3332ec4ac1dc2929",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276299843,
-    "wof:lastmodified":1566649003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ap So Do",
     "wof:parent_id":1108782061,
     "wof:placetype":"locality",

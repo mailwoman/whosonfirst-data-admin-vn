@@ -26,6 +26,12 @@
     "lbl:bbox":"106.41194,22.40939,106.45194,22.44939",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8045785449500: \"c1ea11ff-a3af-4f93-8eb8-d75a246c17d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1582863
+        "gn:id":1582863,
+        "ovtr:id":"c1ea11ff-a3af-4f93-8eb8-d75a246c17d0"
     },
     "wof:country":"VN",
     "wof:geomhash":"a1ec5de56e859fae315e125bcafb3773",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326923107,
-    "wof:lastmodified":1566647337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thi Tran GJong Khe",
     "wof:parent_id":1108780901,
     "wof:placetype":"locality",

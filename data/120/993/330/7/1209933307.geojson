@@ -27,6 +27,12 @@
     "lbl:bbox":"108.03,12.69667,108.07,12.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814606302787: \"e9bae8ef-a0cb-48f0-bf07-4a3262e19841\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1587083
+        "gn:id":1587083,
+        "ovtr:id":"e9bae8ef-a0cb-48f0-bf07-4a3262e19841"
     },
     "wof:country":"VN",
     "wof:geomhash":"3750b655a97c67442ad86d53ff2977bf",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209933307,
-    "wof:lastmodified":1566649715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buon Dha Prong",
     "wof:parent_id":1108781833,
     "wof:placetype":"locality",

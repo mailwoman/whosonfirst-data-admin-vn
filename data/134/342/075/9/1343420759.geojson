@@ -26,6 +26,12 @@
     "lbl:bbox":"106.4938,21.06242,106.5338,21.10242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010209918534: \"bf5764f2-6f4b-46a4-bc57-6960011d01b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1582497
+        "gn:id":1582497,
+        "ovtr:id":"bf5764f2-6f4b-46a4-bc57-6960011d01b1"
     },
     "wof:country":"VN",
     "wof:geomhash":"35aaf55aac64cc335afada666fa157ff",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343420759,
-    "wof:lastmodified":1566648194,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thi Tran Dong Trieu",
     "wof:parent_id":1108781135,
     "wof:placetype":"locality",

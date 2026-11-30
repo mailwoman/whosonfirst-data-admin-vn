@@ -26,6 +26,12 @@
     "lbl:bbox":"104.81333,20.76333,104.85333,20.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772355463016: \"8139bb68-b60a-433c-960d-56e0bc9b1d62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1577070
+        "gn:id":1577070,
+        "ovtr:id":"8139bb68-b60a-433c-960d-56e0bc9b1d62"
     },
     "wof:country":"VN",
     "wof:geomhash":"0b013befdb224d50863d375c7724cf26",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225985973,
-    "wof:lastmodified":1566652260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lang Loung",
     "wof:parent_id":1108781009,
     "wof:placetype":"locality",

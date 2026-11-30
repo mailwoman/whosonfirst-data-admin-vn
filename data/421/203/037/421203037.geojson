@@ -13,6 +13,12 @@
     "lbl:bbox":"108.23694,15.86583,108.27694,15.90583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448890980960: \"948d7e80-c52e-4679-bd85-2a2de4a2450c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:concordances":{
         "gn:id":1583478,
         "gp:id":1235108,
+        "ovtr:id":"948d7e80-c52e-4679-bd85-2a2de4a2450c",
         "qs_pg:id":229232
     },
     "wof:country":"VN",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":421203037,
-    "wof:lastmodified":1566651086,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u00d0i\u1ec7n B\u00e0n",
     "wof:parent_id":1108781605,
     "wof:placetype":"locality",

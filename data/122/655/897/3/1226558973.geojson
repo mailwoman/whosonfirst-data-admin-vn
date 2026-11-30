@@ -26,6 +26,12 @@
     "lbl:bbox":"109.01333,14.18,109.05333,14.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685302047163: \"5dd8d705-a197-481d-b453-bd0785ee0cec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1563604
+        "gn:id":1563604,
+        "ovtr:id":"5dd8d705-a197-481d-b453-bd0785ee0cec"
     },
     "wof:country":"VN",
     "wof:geomhash":"be74ed4dd4f3f007cf4a9fbd26c919e2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226558973,
-    "wof:lastmodified":1566652414,
+    "wof:lastmodified":1796066469,
     "wof:name":"Truc Dao",
     "wof:parent_id":1108781675,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"108.49667,14.73,108.53667,14.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061206986882: \"03788695-e9b0-4f11-9f35-2fbd7e7f6b55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1562813
+        "gn:id":1562813,
+        "ovtr:id":"03788695-e9b0-4f11-9f35-2fbd7e7f6b55"
     },
     "wof:country":"VN",
     "wof:geomhash":"a013523c2ed596799cf11cfc831b00de",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343377543,
-    "wof:lastmodified":1566647752,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vi Ho Lak",
     "wof:parent_id":1108781783,
     "wof:placetype":"locality",

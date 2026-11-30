@@ -26,6 +26,12 @@
     "lbl:bbox":"103.32165,22.50031,103.36165,22.54031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361777583774: \"21649f79-5e4c-49fb-aab4-d4207c3a2f1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10356544
+        "gn:id":10356544,
+        "ovtr:id":"21649f79-5e4c-49fb-aab4-d4207c3a2f1c"
     },
     "wof:country":"VN",
     "wof:geomhash":"702ea5ed394c28afdd8451c5579fb070",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343780995,
-    "wof:lastmodified":1566647963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phieng Danh",
     "wof:parent_id":1108780987,
     "wof:placetype":"locality",

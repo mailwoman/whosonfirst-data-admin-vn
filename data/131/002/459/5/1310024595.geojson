@@ -26,6 +26,12 @@
     "lbl:bbox":"107.71333,15.04667,107.75333,15.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994302898022: \"a78a586d-32d3-4702-bd34-bf14da7a8bfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1584142
+        "gn:id":1584142,
+        "ovtr:id":"a78a586d-32d3-4702-bd34-bf14da7a8bfa"
     },
     "wof:country":"VN",
     "wof:geomhash":"1da73fba09e0314c75e6cf6636a7cd72",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310024595,
-    "wof:lastmodified":1566650734,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dak Pek",
     "wof:parent_id":1108781777,
     "wof:placetype":"locality",

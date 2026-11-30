@@ -26,6 +26,12 @@
     "lbl:bbox":"105.86683,17.727,105.90683,17.767",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8550070796531: \"06fc5349-e9ef-4c86-bb2b-d8f7dd0f9ed5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646694
+        "gn:id":8646694,
+        "ovtr:id":"06fc5349-e9ef-4c86-bb2b-d8f7dd0f9ed5"
     },
     "wof:country":"VN",
     "wof:geomhash":"296c8ba8b8c590ae57d4cebb1a07c336",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225860413,
-    "wof:lastmodified":1566652209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dang Hoa",
     "wof:parent_id":1108781525,
     "wof:placetype":"locality",

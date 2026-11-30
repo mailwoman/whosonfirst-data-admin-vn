@@ -26,6 +26,12 @@
     "lbl:bbox":"108.84447,14.32416,108.88447,14.36416",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8748576956068: \"3f00060e-8403-44ed-8491-bb618adf32f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8708572
+        "gn:id":8708572,
+        "ovtr:id":"3f00060e-8403-44ed-8491-bb618adf32f7"
     },
     "wof:country":"VN",
     "wof:geomhash":"b25db86f9f9970a836abde6d8f1f719f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209726329,
-    "wof:lastmodified":1566649880,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lang Muoi",
     "wof:parent_id":1108781673,
     "wof:placetype":"locality",

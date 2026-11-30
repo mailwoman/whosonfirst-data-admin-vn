@@ -29,6 +29,12 @@
     "lbl:bbox":"105.5572,10.25202,105.5972,10.29202",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981297182804: \"0948781b-4da6-4482-8963-bd4c75b7f86d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1592130
+        "gn:id":1592130,
+        "ovtr:id":"0948781b-4da6-4482-8963-bd4c75b7f86d"
     },
     "wof:country":"VN",
     "wof:geomhash":"74b0f50f814f1c49e7382589fe493daa",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243257959,
-    "wof:lastmodified":1566651399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tan Dinh Hamlet",
     "wof:parent_id":1108782187,
     "wof:placetype":"locality",

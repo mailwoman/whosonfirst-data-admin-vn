@@ -26,6 +26,12 @@
     "lbl:bbox":"105.96333,20.88,106.00333,20.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185625384368: \"193300ff-a8a1-43eb-91e2-d24cbf7792fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1584331
+        "gn:id":1584331,
+        "ovtr:id":"193300ff-a8a1-43eb-91e2-d24cbf7792fa"
     },
     "wof:country":"VN",
     "wof:geomhash":"2f1d753cd73674b8fb29c08a37260216",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309924789,
-    "wof:lastmodified":1566650984,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dai Hanh",
     "wof:parent_id":1108781299,
     "wof:placetype":"locality",

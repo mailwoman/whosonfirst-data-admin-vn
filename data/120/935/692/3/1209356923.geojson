@@ -26,6 +26,12 @@
     "lbl:bbox":"108.41333,15.53,108.45333,15.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632159897869: \"f6decd5f-bd9e-4f35-ba0d-c0c81e6d01f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1585544
+        "gn:id":1585544,
+        "ovtr:id":"f6decd5f-bd9e-4f35-ba0d-c0c81e6d01f1"
     },
     "wof:country":"VN",
     "wof:geomhash":"7bc85392800aca19cb928ef6258ed24a",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209356923,
-    "wof:lastmodified":1566649710,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chien Dang",
     "wof:parent_id":85632763,
     "wof:placetype":"locality",

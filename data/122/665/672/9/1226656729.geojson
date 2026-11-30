@@ -26,6 +26,12 @@
     "lbl:bbox":"106.76333,10.88,106.80333,10.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8863771820972: \"bbc05f12-4f8f-4150-97a5-f01d3a33e801\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1582901
+        "gn:id":1582901,
+        "ovtr:id":"bbc05f12-4f8f-4150-97a5-f01d3a33e801"
     },
     "wof:country":"VN",
     "wof:geomhash":"618d0b1e772d01b940943fa25e18b154",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226656729,
-    "wof:lastmodified":1566652444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dong Hoa Xoc",
     "wof:parent_id":1108781963,
     "wof:placetype":"locality",

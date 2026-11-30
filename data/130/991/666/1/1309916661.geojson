@@ -27,6 +27,12 @@
     "lbl:bbox":"105.17602,8.97214,105.21602,9.01214",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8840745166135: \"673a6c59-d845-45f3-8910-eda7400ea90b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1566889
+        "gn:id":1566889,
+        "ovtr:id":"673a6c59-d845-45f3-8910-eda7400ea90b"
     },
     "wof:country":"VN",
     "wof:geomhash":"cf1f6a986c08f91a44f8873336acd297",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309916661,
-    "wof:lastmodified":1566650937,
+    "wof:lastmodified":1796066469,
     "wof:name":"GJam Doi",
     "wof:parent_id":1108782337,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"108.33395,14.59667,108.37395,14.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199263032358: \"0683eee2-2639-446d-8b93-17c76b92dc91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8676064
+        "gn:id":8676064,
+        "ovtr:id":"0683eee2-2639-446d-8b93-17c76b92dc91"
     },
     "wof:country":"VN",
     "wof:geomhash":"56d4ab860f7ca2831441f7863c3543ee",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242986219,
-    "wof:lastmodified":1566651504,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kon Leng",
     "wof:parent_id":1108781783,
     "wof:placetype":"locality",

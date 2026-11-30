@@ -26,6 +26,12 @@
     "lbl:bbox":"106.29667,20.11333,106.33667,20.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284966833420: \"7aa898b0-6c0d-47a0-8d1f-5171b20c0df1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1560459
+        "gn:id":1560459,
+        "ovtr:id":"7aa898b0-6c0d-47a0-8d1f-5171b20c0df1"
     },
     "wof:country":"VN",
     "wof:geomhash":"17df028732d55471da9c5546479e1390",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209121509,
-    "wof:lastmodified":1566649556,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xuong Dien",
     "wof:parent_id":85632763,
     "wof:placetype":"locality",

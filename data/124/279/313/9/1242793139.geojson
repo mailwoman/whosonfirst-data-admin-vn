@@ -26,6 +26,12 @@
     "lbl:bbox":"105.68,21.06333,105.72,21.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949332875807: \"ad27519d-614f-49a2-86b3-c77482725f3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1583907
+        "gn:id":1583907,
+        "ovtr:id":"ad27519d-614f-49a2-86b3-c77482725f3e"
     },
     "wof:country":"VN",
     "wof:geomhash":"cdc20f7e295369ffb2daf96b67b39959",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242793139,
-    "wof:lastmodified":1566651469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dan Hoi",
     "wof:parent_id":1108780827,
     "wof:placetype":"locality",

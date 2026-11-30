@@ -26,6 +26,12 @@
     "lbl:bbox":"108.27129,14.63867,108.31129,14.67867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345602486124: \"bc5ba211-4045-46e8-8d86-a99df1b63047\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8676065
+        "gn:id":8676065,
+        "ovtr:id":"bc5ba211-4045-46e8-8d86-a99df1b63047"
     },
     "wof:country":"VN",
     "wof:geomhash":"1865637ccf9fdb05c2bfc84744e4e9af",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310024675,
-    "wof:lastmodified":1566650731,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kon Cheng",
     "wof:parent_id":1108781783,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"104.64667,10.16333,104.68667,10.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8908555374951: \"fd0975e3-2bf7-4dda-9e25-3b2eefa2dc79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1592422
+        "gn:id":1592422,
+        "ovtr:id":"fd0975e3-2bf7-4dda-9e25-3b2eefa2dc79"
     },
     "wof:country":"VN",
     "wof:geomhash":"d6060c98f93c097c72870bafac081710",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259836067,
-    "wof:lastmodified":1566651731,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xom Rach Dung",
     "wof:parent_id":1108782223,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"106.67149,10.16964,106.71149,10.20964",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554480041017: \"4c5af2c5-e363-47c6-96c9-a15fb24e5771\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1587883
+        "gn:id":1587883,
+        "ovtr:id":"4c5af2c5-e363-47c6-96c9-a15fb24e5771"
     },
     "wof:country":"VN",
     "wof:geomhash":"ff25190afc9880d233b56b5ec34bf4c4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277080563,
-    "wof:lastmodified":1566648864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Binh Dai",
     "wof:parent_id":1108782123,
     "wof:placetype":"locality",

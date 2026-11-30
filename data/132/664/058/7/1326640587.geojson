@@ -26,6 +26,12 @@
     "lbl:bbox":"105.96923,20.69893,106.00923,20.73893",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582690711808: \"434a1aca-0175-4d5a-b9da-4302636e5405\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1582191
+        "gn:id":1582191,
+        "ovtr:id":"434a1aca-0175-4d5a-b9da-4302636e5405"
     },
     "wof:country":"VN",
     "wof:geomhash":"b3ed097cb1410e642677da5450a31000",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326640587,
-    "wof:lastmodified":1566647603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Duc Thinh",
     "wof:parent_id":1108781309,
     "wof:placetype":"locality",

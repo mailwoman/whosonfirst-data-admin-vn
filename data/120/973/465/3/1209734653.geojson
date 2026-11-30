@@ -26,6 +26,12 @@
     "lbl:bbox":"106.78039,10.69825,106.82039,10.73825",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8948421942923: \"a77ad772-41d9-4b7f-a938-c3fab9d9da16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9075934
+        "gn:id":9075934,
+        "ovtr:id":"a77ad772-41d9-4b7f-a938-c3fab9d9da16"
     },
     "wof:country":"VN",
     "wof:geomhash":"92066a61268ce01610a91b41a10e1b93",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209734653,
-    "wof:lastmodified":1566649807,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dong Ong Dong",
     "wof:parent_id":1108781987,
     "wof:placetype":"locality",

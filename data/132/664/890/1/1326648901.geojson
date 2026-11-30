@@ -26,6 +26,12 @@
     "lbl:bbox":"108.99667,14.03,109.03667,14.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042040198268: \"d09866e7-1dcc-479f-96d6-4194c95bf4a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1580822
+        "gn:id":1580822,
+        "ovtr:id":"d09866e7-1dcc-479f-96d6-4194c95bf4a7"
     },
     "wof:country":"VN",
     "wof:geomhash":"6672d828c4997ef452f8d20a40062f12",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326648901,
-    "wof:lastmodified":1566647602,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoa Dai",
     "wof:parent_id":1108781681,
     "wof:placetype":"locality",

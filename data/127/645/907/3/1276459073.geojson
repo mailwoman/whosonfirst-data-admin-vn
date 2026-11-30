@@ -26,6 +26,12 @@
     "lbl:bbox":"105.81348,22.44276,105.85348,22.48276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8987938016784: \"58c853e6-049c-447b-86dc-6d78307ad340\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8311477
+        "gn:id":8311477,
+        "ovtr:id":"58c853e6-049c-447b-86dc-6d78307ad340"
     },
     "wof:country":"VN",
     "wof:geomhash":"4869a624402ebe810d7b50ab0c9396d9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276459073,
-    "wof:lastmodified":1566648938,
+    "wof:lastmodified":1796066469,
     "wof:name":"Na Duon",
     "wof:parent_id":1108780907,
     "wof:placetype":"locality",

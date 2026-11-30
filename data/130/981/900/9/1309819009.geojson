@@ -26,6 +26,12 @@
     "lbl:bbox":"109.14667,13.91333,109.18667,13.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897182132543: \"57266077-d44f-431d-8893-8b637635addd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1583313
+        "gn:id":1583313,
+        "ovtr:id":"57266077-d44f-431d-8893-8b637635addd"
     },
     "wof:country":"VN",
     "wof:geomhash":"2a912f357ec7243c916455993dd09005",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309819009,
-    "wof:lastmodified":1566651028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dinh Thuan",
     "wof:parent_id":1108781683,
     "wof:placetype":"locality",

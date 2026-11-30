@@ -26,6 +26,12 @@
     "lbl:bbox":"105.51739,22.46119,105.55739,22.50119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8085610675245: \"2e3c1bbf-ea08-45cd-a059-2e0cbd0f1d7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1569794
+        "gn:id":1569794,
+        "ovtr:id":"2e3c1bbf-ea08-45cd-a059-2e0cbd0f1d7a"
     },
     "wof:country":"VN",
     "wof:geomhash":"781a20886cff13b3b3e7c4f632797322",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209834635,
-    "wof:lastmodified":1566649527,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phai Kham",
     "wof:parent_id":1108780925,
     "wof:placetype":"locality",

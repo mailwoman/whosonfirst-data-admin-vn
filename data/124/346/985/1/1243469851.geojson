@@ -26,6 +26,12 @@
     "lbl:bbox":"109.26333,13.19667,109.30333,13.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743007985631: \"64d2cb26-d990-4222-acab-c1bb16f1bd24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1580820
+        "gn:id":1580820,
+        "ovtr:id":"64d2cb26-d990-4222-acab-c1bb16f1bd24"
     },
     "wof:country":"VN",
     "wof:geomhash":"3da1b57a3c74296bae01c430a602b353",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243469851,
-    "wof:lastmodified":1566651348,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoa Da",
     "wof:parent_id":1108781699,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"109.16333,13.29667,109.20333,13.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377519325507: \"9e13c364-91af-4d2f-b504-3f09491677c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1583307
+        "gn:id":1583307,
+        "ovtr:id":"9e13c364-91af-4d2f-b504-3f09491677c6"
     },
     "wof:country":"VN",
     "wof:geomhash":"87e89c7bcd4741e06f31adc1a6aa75cc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276567505,
-    "wof:lastmodified":1566649043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dinh Trung",
     "wof:parent_id":1108781699,
     "wof:placetype":"locality",

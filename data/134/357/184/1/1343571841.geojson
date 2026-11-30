@@ -26,6 +26,12 @@
     "lbl:bbox":"107.49667,11.13,107.53667,11.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8198147789849: \"16cfc838-c68f-436f-a8b2-d590cac81490\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1562168
+        "gn:id":1562168,
+        "ovtr:id":"16cfc838-c68f-436f-a8b2-d590cac81490"
     },
     "wof:country":"VN",
     "wof:geomhash":"9e6dc00113e1cd1b9862a1b01677ef15",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343571841,
-    "wof:lastmodified":1566648027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vo Dat",
     "wof:parent_id":1108781767,
     "wof:placetype":"locality",

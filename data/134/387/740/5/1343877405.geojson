@@ -26,6 +26,12 @@
     "lbl:bbox":"107.00238,21.78852,107.04238,21.82852",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572090788642: \"05748331-6b81-4a3f-8ea0-7b533abb97e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8522179
+        "gn:id":8522179,
+        "ovtr:id":"05748331-6b81-4a3f-8ea0-7b533abb97e2"
     },
     "wof:country":"VN",
     "wof:geomhash":"0fff641912874ca8ef432a1e3bd03ce0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343877405,
-    "wof:lastmodified":1566648210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goc Nhan",
     "wof:parent_id":1108781105,
     "wof:placetype":"locality",

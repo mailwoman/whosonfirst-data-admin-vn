@@ -26,6 +26,12 @@
     "lbl:bbox":"105.53,22.41333,105.57,22.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728369684357: \"a1eb7d25-815e-4f8d-aacb-908bc0b09bc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1583891
+        "gn:id":1583891,
+        "ovtr:id":"a1eb7d25-815e-4f8d-aacb-908bc0b09bc5"
     },
     "wof:country":"VN",
     "wof:geomhash":"63228db7ebcb8d7fe264449523e712d8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243373747,
-    "wof:lastmodified":1566651163,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dan Mey",
     "wof:parent_id":1108780925,
     "wof:placetype":"locality",

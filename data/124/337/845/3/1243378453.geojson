@@ -26,6 +26,12 @@
     "lbl:bbox":"105.79667,9.94667,105.83667,9.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644731952243: \"e7b2629c-1d8a-4d66-85d8-d389ac4e8da6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1582670
+        "gn:id":1582670,
+        "ovtr:id":"e7b2629c-1d8a-4d66-85d8-d389ac4e8da6"
     },
     "wof:country":"VN",
     "wof:geomhash":"0532efdbc5be5944da90171c056ab967",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243378453,
-    "wof:lastmodified":1566651140,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dong Phu",
     "wof:parent_id":1108782257,
     "wof:placetype":"locality",

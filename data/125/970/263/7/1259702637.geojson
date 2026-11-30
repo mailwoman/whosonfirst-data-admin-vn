@@ -26,6 +26,12 @@
     "lbl:bbox":"105.86333,20.83,105.90333,20.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328434608152: \"045b997f-375e-4c58-b90d-1ae0cfc3496b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1582275
+        "gn:id":1582275,
+        "ovtr:id":"045b997f-375e-4c58-b90d-1ae0cfc3496b"
     },
     "wof:country":"VN",
     "wof:geomhash":"8b4f110a6d364c3015c6dd0cffa53883",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259702637,
-    "wof:lastmodified":1566651746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Duc Trach",
     "wof:parent_id":1108780841,
     "wof:placetype":"locality",

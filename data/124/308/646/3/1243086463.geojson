@@ -26,6 +26,12 @@
     "lbl:bbox":"109.03,14.11333,109.07,14.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746324177695: \"df148305-73f4-458f-bdfa-058019b1378f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1584261
+        "gn:id":1584261,
+        "ovtr:id":"df148305-73f4-458f-bdfa-058019b1378f"
     },
     "wof:country":"VN",
     "wof:geomhash":"76a94dfe0bb43ba3cdb9952230f592bd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243086463,
-    "wof:lastmodified":1566651178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dai Thanh",
     "wof:parent_id":1108781675,
     "wof:placetype":"locality",

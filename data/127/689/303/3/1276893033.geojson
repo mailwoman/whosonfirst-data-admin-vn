@@ -26,6 +26,12 @@
     "lbl:bbox":"109.06333,13.94667,109.10333,13.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264486474363: \"02d8634e-af38-4988-9be9-a0a6c3287ac0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1578976
+        "gn:id":1578976,
+        "ovtr:id":"02d8634e-af38-4988-9be9-a0a6c3287ac0"
     },
     "wof:country":"VN",
     "wof:geomhash":"f06c2bb3ea604fd0a7634f38a809b101",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276893033,
-    "wof:lastmodified":1566648975,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kieu Dong",
     "wof:parent_id":1108781681,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"108.08,11.58,108.12,11.62",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627143498393: \"20d59943-c321-4866-81b1-659b84253338\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1572757
+        "gn:id":1572757,
+        "ovtr:id":"20d59943-c321-4866-81b1-659b84253338"
     },
     "wof:country":"VN",
     "wof:geomhash":"44bf98f8a36c525d13ad5f08da266378",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343519517,
-    "wof:lastmodified":1566648037,
+    "wof:lastmodified":1796066469,
     "wof:name":"N'dong Dor",
     "wof:parent_id":1108781899,
     "wof:placetype":"locality",

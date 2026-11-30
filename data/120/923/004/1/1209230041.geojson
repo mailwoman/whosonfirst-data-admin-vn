@@ -26,6 +26,12 @@
     "lbl:bbox":"105.22156,21.64151,105.26156,21.68151",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8389850340223: \"b85e4e2f-69b8-4888-a394-64e13be2a4a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8138363
+        "gn:id":8138363,
+        "ovtr:id":"b85e4e2f-69b8-4888-a394-64e13be2a4a6"
     },
     "wof:country":"VN",
     "wof:geomhash":"efcdeb0726854581f29c7c4b99cc488b",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209230041,
-    "wof:lastmodified":1566649598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sa Huong",
     "wof:parent_id":85632763,
     "wof:placetype":"locality",

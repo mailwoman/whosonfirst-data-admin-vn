@@ -26,6 +26,12 @@
     "lbl:bbox":"107.69667,14.89667,107.73667,14.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8350805015363: \"08b96aec-5823-4a5b-9711-b1c89818df2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1584431
+        "gn:id":1584431,
+        "ovtr:id":"08b96aec-5823-4a5b-9711-b1c89818df2d"
     },
     "wof:country":"VN",
     "wof:geomhash":"a327b7395cf9eec8cd7dc2d5afb252dd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209830713,
-    "wof:lastmodified":1566649523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poste de Daksui",
     "wof:parent_id":1108781779,
     "wof:placetype":"locality",

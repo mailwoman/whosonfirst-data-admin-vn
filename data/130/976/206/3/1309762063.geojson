@@ -26,6 +26,12 @@
     "lbl:bbox":"108.53499,12.083,108.57499,12.123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800287998826: \"ca173f0b-7635-44f2-8907-923f4c2d3d76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10029489
+        "gn:id":10029489,
+        "ovtr:id":"ca173f0b-7635-44f2-8907-923f4c2d3d76"
     },
     "wof:country":"VN",
     "wof:geomhash":"0ca90ef8eba41f69e2d41f69c526d255",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309762063,
-    "wof:lastmodified":1566650977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Dab Lah",
     "wof:parent_id":1108781891,
     "wof:placetype":"locality",

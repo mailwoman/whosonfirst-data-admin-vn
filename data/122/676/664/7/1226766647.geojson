@@ -26,6 +26,12 @@
     "lbl:bbox":"106.0615,21.09579,106.1015,21.13579",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8200719814389: \"01538cf0-4215-45e6-afce-8af18ab8a514\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9871571
+        "gn:id":9871571,
+        "ovtr:id":"01538cf0-4215-45e6-afce-8af18ab8a514"
     },
     "wof:country":"VN",
     "wof:geomhash":"331e3b4eabe5036c32c973dea01015ab",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226766647,
-    "wof:lastmodified":1566652308,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luong Van",
     "wof:parent_id":1108781223,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"104.49667,21.58,104.53667,21.62",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8731728689740: \"6b376b21-a24c-4442-a3b3-f2c8351d42c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1590802
+        "gn:id":1590802,
+        "ovtr:id":"6b376b21-a24c-4442-a3b3-f2c8351d42c0"
     },
     "wof:country":"VN",
     "wof:geomhash":"1fe0cc475b25d3aaf56fbaa5959e9864",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326545303,
-    "wof:lastmodified":1566647636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ban Cong Na",
     "wof:parent_id":1108781023,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"106.33532,20.53651,106.37532,20.57651",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8348699384311: \"c322265f-ac06-4ee3-ab2e-cc21a974034b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8569646
+        "gn:id":8569646,
+        "ovtr:id":"c322265f-ac06-4ee3-ab2e-cc21a974034b"
     },
     "wof:country":"VN",
     "wof:geomhash":"457d20c1a4e89c668fa5c8ea3993d9bf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260024007,
-    "wof:lastmodified":1566650248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dong Hung",
     "wof:parent_id":1108781321,
     "wof:placetype":"locality",

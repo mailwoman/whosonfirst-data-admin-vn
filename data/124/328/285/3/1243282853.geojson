@@ -26,6 +26,12 @@
     "lbl:bbox":"108.53753,14.63858,108.57753,14.67858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8426381612365: \"1f655145-63a8-4fdf-bb9b-d877b0f0b1cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8673407
+        "gn:id":8673407,
+        "ovtr:id":"1f655145-63a8-4fdf-bb9b-d877b0f0b1cf"
     },
     "wof:country":"VN",
     "wof:geomhash":"d44f881c6bc43bdbc4282f1aefc7293f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243282853,
-    "wof:lastmodified":1566651612,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mang K Ra",
     "wof:parent_id":1108781661,
     "wof:placetype":"locality",

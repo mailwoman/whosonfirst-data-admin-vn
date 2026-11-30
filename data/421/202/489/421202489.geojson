@@ -13,6 +13,13 @@
     "lbl:bbox":"103.940189,10.212829,103.980189,10.252829",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8531735: \"Phu Quoc\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8531735"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -246,6 +253,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":8531735,
         "gp:id":1244351,
         "qs_pg:id":222914,
         "wd:id":"Q146695"
@@ -263,7 +271,7 @@
         }
     ],
     "wof:id":421202489,
-    "wof:lastmodified":1690921581,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ph\u00fa Qu\u1ed1c",
     "wof:parent_id":1108782245,
     "wof:placetype":"locality",

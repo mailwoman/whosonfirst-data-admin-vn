@@ -26,6 +26,12 @@
     "lbl:bbox":"107.78026,15.64858,107.82026,15.68858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275046357194: \"bbf4057c-9eb0-48fa-b111-8f34972033fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1885375
+        "gn:id":1885375,
+        "ovtr:id":"bbf4057c-9eb0-48fa-b111-8f34972033fd"
     },
     "wof:country":"VN",
     "wof:geomhash":"f4c0df19b98a33b4e75448439685a675",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327376069,
-    "wof:lastmodified":1566647209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa Cang",
     "wof:parent_id":1108781611,
     "wof:placetype":"locality",

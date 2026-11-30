@@ -26,6 +26,12 @@
     "lbl:bbox":"106.00536,17.86389,106.04536,17.90389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517058553619: \"50c5e931-f14b-421a-99b9-e96e7d5b539e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8646553
+        "gn:id":8646553,
+        "ovtr:id":"50c5e931-f14b-421a-99b9-e96e7d5b539e"
     },
     "wof:country":"VN",
     "wof:geomhash":"adf223df56482a1bc3812c87d0430e1e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1292918819,
-    "wof:lastmodified":1566648673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dong Le",
     "wof:parent_id":1108781527,
     "wof:placetype":"locality",

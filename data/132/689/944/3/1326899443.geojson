@@ -26,6 +26,12 @@
     "lbl:bbox":"105.10472,9.75778,105.14472,9.79778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105973756668: \"9470ad9a-e6f1-4758-bc66-7c08e5ac15b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1582415
+        "gn:id":1582415,
+        "ovtr:id":"9470ad9a-e6f1-4758-bc66-7c08e5ac15b2"
     },
     "wof:country":"VN",
     "wof:geomhash":"b2d76ce76d1764591189a443e9e71d6e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326899443,
-    "wof:lastmodified":1566647243,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dong Yen",
     "wof:parent_id":1108782237,
     "wof:placetype":"locality",

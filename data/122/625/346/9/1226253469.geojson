@@ -26,6 +26,12 @@
     "lbl:bbox":"107.71436,14.49745,107.75436,14.53745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030309720504: \"537f2497-3090-4988-aac1-fe0aa59c536a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8676037
+        "gn:id":8676037,
+        "ovtr:id":"537f2497-3090-4988-aac1-fe0aa59c536a"
     },
     "wof:country":"VN",
     "wof:geomhash":"e3af06c4b5445cfd1b25e2bbb1a93e1c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226253469,
-    "wof:lastmodified":1566652273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dak De",
     "wof:parent_id":1108781789,
     "wof:placetype":"locality",

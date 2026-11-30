@@ -26,6 +26,12 @@
     "lbl:bbox":"108.18353,12.71391,108.22353,12.75391",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024777742981: \"b0e95b20-6de7-4bf8-93f1-568b13cd9d75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10177807
+        "gn:id":10177807,
+        "ovtr:id":"b0e95b20-6de7-4bf8-93f1-568b13cd9d75"
     },
     "wof:country":"VN",
     "wof:geomhash":"1202f022aa22c45002bf0360d4bd7aca",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276773845,
-    "wof:lastmodified":1566649294,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rieng B",
     "wof:parent_id":1108781857,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"104.99632,9.65639,105.03632,9.69639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668615537340: \"8e2920f5-73e8-42e7-bf2d-c02f4a83de79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1582904
+        "gn:id":1582904,
+        "ovtr:id":"8e2920f5-73e8-42e7-bf2d-c02f4a83de79"
     },
     "wof:country":"VN",
     "wof:geomhash":"fbee44a9d00e476f6fc9cb040fee1b1c",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209484239,
-    "wof:lastmodified":1566649515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dong Hoa",
     "wof:parent_id":85632763,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"108.89667,14.93,108.93667,14.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573650617823: \"c62523a6-3475-4e66-b72d-bcee180e95f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1582393
+        "gn:id":1582393,
+        "ovtr:id":"c62523a6-3475-4e66-b72d-bcee180e95f9"
     },
     "wof:country":"VN",
     "wof:geomhash":"29537a78ef9ec765bdc5d43108ac251c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209924865,
-    "wof:lastmodified":1566649681,
+    "wof:lastmodified":1796066469,
     "wof:name":"Don Luong",
     "wof:parent_id":1108781657,
     "wof:placetype":"locality",

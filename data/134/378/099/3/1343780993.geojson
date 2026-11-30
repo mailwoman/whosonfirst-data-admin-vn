@@ -26,6 +26,12 @@
     "lbl:bbox":"109.19667,13.89667,109.23667,13.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402565705574: \"1adb457b-1630-4adc-ae6c-b49e612306d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1570892
+        "gn:id":1570892,
+        "ovtr:id":"1adb457b-1630-4adc-ae6c-b49e612306d6"
     },
     "wof:country":"VN",
     "wof:geomhash":"92ca6ccfd728e9c8383616a30c8a4569",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343780993,
-    "wof:lastmodified":1566647963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pho Dong",
     "wof:parent_id":1108781687,
     "wof:placetype":"locality",
